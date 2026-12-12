@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking & Contact | Rupashinge TravelersX</title>
+
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">Rupashinge Travelers<span>X</span></h1>
+
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about page.html">About Us</a></li>
+            <li><a href="Tour Packages.html">Packages</a></li>
+            <li><a href="booking.html">Booking & Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="booking-banner">
+        <h1>Book Your Next Adventure</h1>
+        <p>Your dream destination is just one step away.</p>
+    </section>
+
+    <section class="booking-section">
+
+        <h2><center>Plan Your Trip</center></h2>
+        <p><center>Fill in the details below to make your booking request.</center></p>
+    
+        <form class="booking-form" onsubmit="alert('Thank you! Your booking request has been received.'); return false;">
+    
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+    
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+    
+            <label>Select Destination</label>
+            <select required>
+                <option value="">Choose a destination</option>
+                <option>Bali, Indonesia</option>
+                <option>Paris, France</option>
+                <option>Switzerland</option>
+            </select>
+    
+            <label>Travel Date</label>
+            <input type="date" required>
+    
+            <label>Number of Travellers</label>
+            <input type="number" min="1" placeholder="Number of people" required>
+    
+            <label>Additional Message</label>
+            <textarea placeholder="Tell us about your travel plans"></textarea>
+    
+            <button type="submit">Submit Booking</button>
+    
+        </form>
+    
+    </section>
+    <section class="packages-banner">
+        <h1>Explore Our Tour Packages</h1>
+        <p>Discover amazing destinations and find your next adventure.</p>
+    </section>
+    <section class="packages">
+        <h2>Our Popular Tour Packages</h2>
+        <p>Choose your dream destination.</p>
+    
+        <div class="package-container">
+    
+            <div class="package-card">
+                <img src="baliii.jpg.jpeg" alt="Bali">
+                <h3>Bali, Indonesia</h3>
+                <p>Enjoy tropical beaches, beautiful temples and unforgettable adventures.</p>
+                <h4>7 Days / 6 Nights</h4>
+            </div>
+    
+            <div class="package-card">
+                <img src="paris.jpg.jpeg" alt="Paris">
+                <h3>Paris, France</h3>
+                <p>Explore famous landmarks, romantic streets and amazing culture.</p>
+                <h4>5 Days / 4 Nights</h4>
+            </div>
+    
+            <div class="package-card">
+                <img src="swiss.jpg.jpeg" alt="Switzerland">
+                <h3>Switzerland</h3>
+                <p>Discover breathtaking mountains, lakes and peaceful landscapes.</p>
+                <h4>8 Days / 7 Nights</h4>
+            </div>
+    
+        </div>
+    </section>
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+    
+        <p><strong>Email:</strong> info@RupasingheTravelersX.com</p>
+        <p><strong>Phone:</strong> +94 77 123 4567</p>
+        <p><strong>Location:</strong> Colombo, Sri Lanka</p>
+    </div>
+</header>
+
+</body>
+<footer>
+    <p>&copy; 2026 VoyageX Travel Agency. All Rights Reserved.</p>
+    <p>Explore the World. Experience More.</p>
+</footer>
+</html>

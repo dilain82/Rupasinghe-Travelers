@@ -1,0 +1,849 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+
+/* Navigation Bar */
+.navbar {
+    background-color: #8ec52a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+}
+
+.logo span {
+    color: #f5b82e;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.navbar ul li a:hover {
+    color: #f5b82e;
+    transform: translateY(-2px);
+}
+
+
+/* FIRST SLIDE - HOME */
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("7 wonder.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 120px 20px 50px;
+}
+
+.hero-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+/* HERO TEXT */
+
+.hero-content h3 {
+    color: #a6d94a;
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+
+    background-color: #a6d94a;
+    color: #222;
+
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #222;
+}
+
+
+
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        min-height: 80px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px 10px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 100vh;
+        padding-top: 140px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content h3 {
+        font-size: 16px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+}
+/* BRAND TITLE */
+
+.hero-content .brand-title {
+    color: rgb(228, 237, 67);
+    font-size: 48px;
+    margin-bottom: 35px;
+}
+
+
+/* FEATURED DESTINATIONS SECTION */
+
+.destinations-section {
+    width: 100%;
+    min-height: 100vh;
+
+    background-color: white;
+
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.section-heading h3 {
+    color: #a6d94a;
+    font-size: 17px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section-heading h1 {
+    color: #654321;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.section-heading p {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+
+/* DESTINATION CARDS */
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.destination-card {
+    width: 320px;
+    background: white;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.destination-info {
+    padding: 25px;
+    text-align: left;
+}
+
+.destination-info h2 {
+    color: #654321;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.destination-info p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.destination-info a {
+    color: #6a9e27;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.destination-info a:hover {
+    color: #333;
+}
+
+
+/* PACKAGES SECTION */
+
+.packages-section {
+    min-height: 350px;
+    background-color: #f2f5f0;
+
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.packages-section h3 {
+    color: #7da832;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.packages-section h1 {
+    color: #654321;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.packages-section p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .hero-content .brand-title {
+        font-size: 32px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .destinations-section {
+        padding: 60px 15px;
+    }
+
+    .section-heading h1 {
+        font-size: 28px;
+    }
+
+    .destination-card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .packages-section h1 {
+        font-size: 27px;
+    }
+
+}
+/* Footer */
+footer {
+    background-color: #071b33;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+/* ABOUT US PAGE */
+
+.about-banner {
+    background-color: #071b33;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.about-banner h1 {
+    font-size: 45px;
+    color: #f5b82e;
+    margin-bottom: 15px;
+}
+
+.about-banner p {
+    font-size: 18px;
+}
+
+.about-content {
+    padding: 60px 10%;
+    background-color: #f5f5f5;
+}
+
+.about-text {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.about-text h2 {
+    color: #071b33;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* ABOUT IMAGE SECTION */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-description {
+    flex: 1;
+}
+
+.about-description h2 {
+    color: #071b33;
+    margin-bottom: 20px;
+}
+
+.about-description p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+/* TEAM SECTION */
+
+.team {
+    text-align: center;
+    padding: 60px 8%;
+    background-color: #ffffff;
+}
+
+.team h2 {
+    color: #071b33;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.team-card {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.team-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #eeeeee;
+    border-radius: 8px;
+}
+.team-card h3 {
+    color: #071b33;
+    margin-top: 15px;
+}
+
+.team-card p {
+    color: #777777;
+    margin-top: 8px;
+}
+
+/* STATISTICS SECTION */
+
+.statistics {
+    background-color: #071b33;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.stat-box h2 {
+    color: #f5b82e;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.stat-box p {
+    color: white;
+    font-size: 16px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .destination-container {
+        flex-direction: column;
+    }
+
+    .about-section {
+        flex-direction: column;
+    }
+
+    .statistics {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .stat-box {
+        width: 40%;
+    }
+
+    .team-container {
+        flex-direction: column;
+    }
+
+    .team-card {
+        width: 100%;
+    }
+
+}
+/* PACKAGES PAGE BANNER */
+.packages-banner {
+    background-color: #071b33;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.packages-banner h1 {
+    color: #f5b82e;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.packages-banner p {
+    font-size: 18px;
+}
+/* TOUR PACKAGES */
+.packages {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.packages h2 {
+    color: #557e18;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.packages-intro {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.package-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.package-card {
+    background-color: white;
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    padding-bottom: 25px;
+}
+
+.package-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-card h3 {
+    color: #071b33;
+    margin: 20px 10px 10px;
+}
+
+.package-card p {
+    color: #666;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+.package-card h4 {
+    color: #d99b12;
+    font-size: 20px;
+    margin-top: 18px;
+}
+/* PACKAGES RESPONSIVE DESIGN */
+ @media screen and (max-width: 768px) {
+        .navbar {
+            flex-direction: column;
+            gap: 20px;
+        }
+    
+        .navbar ul {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+    
+        .hero-content h1 {
+            font-size: 32px;
+        }
+    
+        .destination-container {
+            flex-direction: column;
+        }
+    
+        .about-section {
+            flex-direction: column;
+        }
+    
+        .statistics {
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+    
+        .stat-box {
+            width: 40%;
+        }
+    
+        .team-container {
+            flex-direction: column;
+        }
+    
+        .team-card {
+            width: 100%;
+        }
+    
+        /* Add these new rules */
+        .package-container {
+            flex-direction: column;
+        }
+    
+        .package-card {
+            width: 100%;
+        }
+    
+        .packages-banner h1 {
+            font-size: 30px;
+        }
+    }
+
+/* BOOKING PAGE BANNER */
+.booking-banner {
+    background-color:#071b33;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.booking-banner h1 {
+    color: #f5b82e;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.booking-banner p {
+    font-size: 18px;
+}
+/* PACKAGES PAGE */
+.packages-banner {
+    background-color: #071b33;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.packages-banner h1 {
+    color: #f5b82e;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.packages-banner p {
+    font-size: 18px;
+}
+/* TOUR PACKAGE CARDS */
+
+.packages {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.packages h2 {
+    color: #071b33;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.packages > p {
+    color: #666;
+}
+
+.package-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.package-card {
+    background-color: white;
+    flex: 1;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    padding-bottom: 25px;
+}
+
+.package-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-card h3 {
+    color: #071b33;
+    margin: 20px 10px 12px;
+}
+
+.package-card p {
+    color: #666;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+.package-card h4 {
+    color: #d99b13;
+    margin-top: 18px;
+}
+/* BOOKING FORM */
+
+.booking-section {
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+}
+
+.booking-form {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.booking-form label {
+    display: block;
+    color: #071b33;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.booking-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #f5b82e;
+    color: #071b33;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+.booking-form button:hover {
+    background-color: #071b33;
+    color: white;
+    transition: 0.3s;
+}
+/* CONTACT INFORMATION */
+
+.contact-info {
+    max-width: 650px;
+    margin: 40px auto 0;
+    padding: 30px;
+    background-color: #071b33;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-info h2 {
+    color: #f5b82e;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+    font-size: 16px;
+}
